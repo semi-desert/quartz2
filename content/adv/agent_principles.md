@@ -6,7 +6,7 @@ tags:
   - ai
   - learning
 created: "2026-10-05"
-updated: "2026-10-05"
+updated: "2026-12-04"
 ---
 
 上级：[[my_research|My Research]]　相关：[[ai_learning_method|AI 辅助学习方法]]、[[minimind|MiniMind]]
@@ -71,6 +71,7 @@ updated: "2026-10-05"
 - 工具调用循环：模型输出 tool_use → 外壳执行 → 结果作为 tool_result 加入历史 → 再请求 → 直到模型只输出文字。
 - 技能按需加载：平时只放名字和描述，用时才读全文，省 token。
 - MCP 是「工具清单」的通用接口标准：任何程序按协议实现服务器，所有支持 MCP 的 Agent 都能接入。
+- 第三方 Agent 技能包选型教训（2026-10-31 调研 `mattpocock/skills` 后总结）：尽量不整包直接安装——自动更新插件本质上等于把 Agent 行为外包给外部作者；现成工作流（如强制 TDD）可能和自身开发纪律冲突；且部分 setup 脚本会自动改写全局规则文件。更稳的做法是拆读思路，只吸收合适部分重写进自己的技能体系。
 
 # 我的理解
 

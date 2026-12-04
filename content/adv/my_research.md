@@ -32,6 +32,11 @@ updated: "2026-12-04"
 | [[ai_dependence_motivation\|依赖 AI 与做事动力]] | 已整理 | 2026-10-26 |
 | [[goodcase_ai\|GoodCase.ai - AI 提示语案例复测站]] | 已核查 | 2026-11-19 |
 | [[huawei_yinyuejia\|华为音悦家：鸿蒙音乐编创软件透视]] | 已核查 | 2026-12-04 |
+| [[ai_video_and_world_models_2026\|2026 参考视频模型与世界模型调研]] | 已整理 | 2026-12-04 |
+| [[ai_3d_and_mocap_notes\|AI 3D 场景与视频动捕工具调研]] | 已调研 | 2026-12-04 |
+| [[local_llm_edge0_vision\|Edge0-145B 本地部署与多模态读图]] | 已实测 | 2026-12-04 |
+| [[electron_unpacking_notes\|Electron 应用拆包与源码还原]] | 已总结 | 2026-12-04 |
+| [[microscope_xsp02\|凤凰 XSP-02 生物显微镜使用笔记]] | 已整理 | 2026-12-04 |
 
 # 主题关系
 
@@ -48,14 +53,20 @@ updated: "2026-12-04"
 	- [[agent_principles|Agent 与 AI 原理]]（LLM 训练、工具调用循环、MCP；20 小时计划）
 	- [[ai_learning_method|AI 辅助学习方法]]（六步学习法、ASD-STE100 简洁输出）
 	- [[rea_reverse_engineering|REA：AI 逆向工程 MCP]]（把 Ghidra/IDA/JADX 等包成 MCP 工具，带证据输出）
+		- [[electron_unpacking_notes|Electron 应用拆包与源码还原]]（asar pickle 头解包、esbuild 注释还原 `.ts`、二进制版本提取）
 	- [[musk_ai_timeline_2026|马斯克 AI 时间表核查]]（信息图《马斯克眼中的未来十年》逐条核对，方向可参考，年份是乐观上限）
 	- [[ai_dependence_motivation|依赖 AI 与做事动力]]（COLM 2026：用 AI 要答案 10 分钟，撤掉后坚持性下降；先想后问、要提示不要答案）
 	- [[goodcase_ai|GoodCase.ai]]（提示语案例库用「换模型重跑」验伪；可迁移的是证据闸门与相机缺陷、接触点等写法）
+	- [[ai_video_and_world_models_2026|参考视频模型与世界模型调研]]（开源/商用参考视频模型对比、Sora 2 API 关停、Genie 4 预演定位）
+	- [[ai_3d_and_mocap_notes|AI 3D 场景与视频动捕工具调研]]（SpaceIntelligence 流程门禁、Blender MCP 技能包、mixamo-llm-mocap 许可与 2080 实测）
+	- [[local_llm_edge0_vision|Edge0-145B 本地部署与读图]]（Strata 视觉编码器拼接、CPU 卸载与 LM Studio 限制排查）
 - [[to_try|想实践清单]]（ESP32 广告拦截器、image-blaster、Opus 视频提示词）
 - [[robotics|机器人 / 无人机 / 扫地机器人]]（Microduck、自组扫地机；已有舵机与编码器电机，缺计算板）
 	- [[tesla_roadster_2026|特斯拉 Roadster 2：吸附与冷气推进]]（倒挂靠气压差，腾空靠反冲；火箭/无人机/机器人入门路线）
 - 产品与软件
 	- [[huawei_yinyuejia|华为音悦家]]（鸿蒙独占轻量级 DAW，软件免费但强绑定高配硬件，民乐采样扎实但不支持 VST/AU）
+- 器材与实操
+	- [[microscope_xsp02|凤凰 XSP-02 生物显微镜]]（400X 实用上限、临时装片与五步操作流程、入门观察顺序）
 
 # 暂停 / 已结
 
