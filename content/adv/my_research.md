@@ -4,7 +4,7 @@ title: My Research
 tags:
   - research
 created: "2026-09-24"
-updated: "2026-11-19"
+updated: "2026-12-04"
 ---
 
 平时捣鼓、研究、阅读的主题总入口。每个主题一篇笔记，按「研究问题 → 要点 → 我的理解 → 待查 → 资料」组织。读书笔记见 [[my_reading|My Reading]]。
@@ -31,6 +31,7 @@ updated: "2026-11-19"
 | [[tesla_roadster_2026\|特斯拉 Roadster 2：吸附与冷气推进]] | 已了解原理 | 2026-10-16 |
 | [[ai_dependence_motivation\|依赖 AI 与做事动力]] | 已整理 | 2026-10-26 |
 | [[goodcase_ai\|GoodCase.ai - AI 提示语案例复测站]] | 已核查 | 2026-11-19 |
+| [[huawei_yinyuejia\|华为音悦家：鸿蒙音乐编创软件透视]] | 已核查 | 2026-12-04 |
 
 # 主题关系
 
@@ -53,6 +54,8 @@ updated: "2026-11-19"
 - [[to_try|想实践清单]]（ESP32 广告拦截器、image-blaster、Opus 视频提示词）
 - [[robotics|机器人 / 无人机 / 扫地机器人]]（Microduck、自组扫地机；已有舵机与编码器电机，缺计算板）
 	- [[tesla_roadster_2026|特斯拉 Roadster 2：吸附与冷气推进]]（倒挂靠气压差，腾空靠反冲；火箭/无人机/机器人入门路线）
+- 产品与软件
+	- [[huawei_yinyuejia|华为音悦家]]（鸿蒙独占轻量级 DAW，软件免费但强绑定高配硬件，民乐采样扎实但不支持 VST/AU）
 
 # 暂停 / 已结
 
