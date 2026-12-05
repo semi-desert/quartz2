@@ -9,7 +9,7 @@ created: "2026-12-04"
 updated: "2026-12-04"
 ---
 
-上级：[[my_research|My Research]]　相关：[[minimind|MiniMind 从零训练小模型]]、[[agent_principles|Agent 与 AI 原理]]
+上级：[[my_research|My Research]]　相关：[[heretic_ara_and_red_teaming|Heretic ARA 流形手术与红队评测透视]]、[[minimind|MiniMind 从零训练小模型]]、[[agent_principles|Agent 与 AI 原理]]
 
 状态：**已实测**（记录日期：2026-11-24）。
 
