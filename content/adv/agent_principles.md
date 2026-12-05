@@ -72,6 +72,7 @@ updated: "2026-12-04"
 - 技能按需加载：平时只放名字和描述，用时才读全文，省 token。
 - MCP 是「工具清单」的通用接口标准：任何程序按协议实现服务器，所有支持 MCP 的 Agent 都能接入。
 - 第三方 Agent 技能包选型教训（2026-10-31 调研 `mattpocock/skills` 后总结）：尽量不整包直接安装——自动更新插件本质上等于把 Agent 行为外包给外部作者；现成工作流（如强制 TDD）可能和自身开发纪律冲突；且部分 setup 脚本会自动改写全局规则文件。更稳的做法是拆读思路，只吸收合适部分重写进自己的技能体系。
+- 上下文文件（`CLAUDE.md` / `AGENTS.md`）的实证边界（2026-12-04 透视 `andrej-karpathy-skills` 后总结）：ETH Zurich 实证研究（`arXiv:2602.11988v3`，2026-09 修订）表明，仓库级上下文文件总体不显著提升任务成功率，却平均推高 20%+ 推理成本；Karpathy 原帖也明确指出仅靠 `CLAUDE.md` 软指令修不掉盲目假设、过度抽象和越界修改。规则文件只应保留模型无法自行推断的非标约定与极精炼的防错短句，真正的杠杆来自外部可验证闭环（测试、脚本、硬钩子）而非道德说教。
 
 # 我的理解
 
@@ -94,3 +95,5 @@ updated: "2026-12-04"
 - MCP Python SDK：https://py.sdk.modelcontextprotocol.io/
 - Tiktokenizer：https://tiktokenizer.vercel.app/
 - Transformer 3D 可视化：https://bbycroft.net/llm
+- ETH Zurich《Evaluating AGENTS.md》（arXiv:2602.11988v3，2026-09）：https://arxiv.org/abs/2602.11988
+- Karpathy Claude Code 实战笔记原帖（2026-01-26）：https://x.com/karpathy/status/2015883857489522876
