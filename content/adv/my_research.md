@@ -4,7 +4,7 @@ title: My Research
 tags:
   - research
 created: "2026-09-24"
-updated: "2026-12-08"
+updated: "2026-12-11"
 ---
 
 平时捣鼓、研究、阅读的主题总入口。每个主题一篇笔记，按「研究问题 → 要点 → 我的理解 → 待查 → 资料」组织。读书笔记见 [[my_reading|My Reading]]。
@@ -39,6 +39,7 @@ updated: "2026-12-08"
 | [[microscope_xsp02\|凤凰 XSP-02 生物显微镜使用笔记]] | 已整理 | 2026-12-04 |
 | [[heretic_ara_and_red_teaming\|Heretic ARA 流形手术与红队评测透视]] | 已读源码 | 2026-12-05 |
 | [[qwenpaw_creator\|QwenPaw Creator 源码透视与视频 Agent 架构]] | 已读源码 | 2026-12-08 |
+| [[qwen_svg\|Qwen-SVG：图像、文字、声音统一写成代码]] | 已核查 | 2026-12-11 |
 
 # 主题关系
 
@@ -64,6 +65,7 @@ updated: "2026-12-08"
 	- [[local_llm_edge0_vision|Edge0-145B 本地部署与读图]]（Strata 视觉编码器拼接、CPU 卸载与 LM Studio 限制排查）
 	- [[heretic_ara_and_red_teaming|Heretic ARA 流形手术与红队评测透视]]（garak/PyRIT 与 Heretic 2.x ARA 源码拆解、Edge0-145B 三道硬墙与本地研究边界）
 	- [[qwenpaw_creator|QwenPaw Creator 源码透视与视频 Agent 架构]]（纯函数派生 WorkGraph DAG、三层 VLM 反幻觉质检、空间群与 N×N 宫格 Prompt 规则、云 API 绑定与生产硬伤）
+		- [[qwen_svg|Qwen-SVG]]（声音写成 MDCT 系数 `<cosine>` 行，与 SVG 画面同文件；只有报告，无权重无指标，不是 Unlimited-SVG 的更新）
 - [[to_try|想实践清单]]（ESP32 广告拦截器、image-blaster、Opus 视频提示词）
 - [[robotics|机器人 / 无人机 / 扫地机器人]]（Microduck、自组扫地机；已有舵机与编码器电机，缺计算板）
 	- [[tesla_roadster_2026|特斯拉 Roadster 2：吸附与冷气推进]]（倒挂靠气压差，腾空靠反冲；火箭/无人机/机器人入门路线）
